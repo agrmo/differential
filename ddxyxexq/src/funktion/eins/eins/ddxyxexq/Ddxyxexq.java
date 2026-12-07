@@ -11,18 +11,18 @@ public class Ddxyxexq implements Einseinsfunktion {
     double bedingungynull;
     
     public Ddxyxexq(double ynull) {
-	this.bedingungynull = ynull;
+        this.bedingungynull = ynull;
     }
 
     public double[] berechne(double[] x) {
 
-	double c = this.bedingungynull - 0.5;
-	double[] y = new double[x.length];
+        double c = this.bedingungynull - 0.5;
+        double[] y = new double[x.length];
 	
-	for (int i = 0; i < x.length; i++) {
-	    y[i] = 0.5 * Math.exp(x[i] * x[i]) + c;
-	}
+        for (int i = 0; i < x.length; i++) {
+            y[i] = 0.5 * Math.exp(x[i] * x[i]) + c;
+        }
 
-	return y;	
+        return y;	
     }
 }

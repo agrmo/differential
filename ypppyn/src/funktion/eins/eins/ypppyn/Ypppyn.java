@@ -16,18 +16,18 @@ public class Ypppyn implements Einseinsfunktion {
     double b;
 
     public Ypppyn(double ea, double eb) {
-	this.a = ea;
-	this.b = eb;
+        this.a = ea;
+        this.b = eb;
     }
 
     public double[] berechne(double[] x) {
 	
-	double[] y = new double[x.length];
+        double[] y = new double[x.length];
 
-	for (int i = 0; i < x.length; i++) {
-	    y[i] = a * Math.cos(x[i]) + b * Math.sin(x[i]);
-	}
+        for (int i = 0; i < x.length; i++) {
+            y[i] = a * Math.cos(x[i]) + b * Math.sin(x[i]);
+        }
 
-	return y;	
+        return y;	
     }
 }
